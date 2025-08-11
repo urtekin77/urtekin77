@@ -1,4 +1,4 @@
-# 👋 Merhaba, Ben Eda Nur ÜRTEKİN!
+# 👋 Merhaba, Ben Eda Nur URTEKİN!
 
 <div align="center">
   
