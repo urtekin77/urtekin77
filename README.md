@@ -54,18 +54,10 @@ Bilgisayar Mühendisiyim ve **otonom sistemler**, **yapay zeka** ve **donanım g
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=urtekin77&layout=compact&theme=radical&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=urtekin77&theme=radical&hide_border=true)
+
 
 </div>
 
-## 🏅 Deneyimlerim
-
-- **🏦 DenizBank** - Student Intern (2021-2022)
-  - Dijital bankacılık ve fintech çözümleri
-  
-- **🧪 Hayat Kimya - AR-GE** - Research Intern (2024)
-  - Plaka tanıma sistemi geliştirme
-  - Algoritma optimizasyonu ve performans iyileştirme
 
 ## 🎯 Şu Anda Odaklandığım Alanlar
 
